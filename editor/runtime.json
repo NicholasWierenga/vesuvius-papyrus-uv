@@ -1,0 +1,92 @@
+[
+  {
+    "name": "CPython",
+    "version": "3.11.9",
+    "filename": "python-3.11.9-embed-amd64.zip",
+    "url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip",
+    "size": 11249023,
+    "sha256": "009d6bf7e3b2ddca3d784fa09f90fe54336d5b60f0e0f305c37f400bf83cfd3b",
+    "metadata": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip.sigstore"
+  },
+  {
+    "name": "bpy",
+    "version": "4.5.18",
+    "filename": "bpy-4.5.18-cp311-cp311-win_amd64.whl",
+    "sha256": "840e463f30ff613331ab7c9fbdfbc52907734df081715889d56502eb5d815d2d",
+    "size": 326323058,
+    "url": "https://files.pythonhosted.org/packages/58/3a/36687dd9ef508e4ab50182e9017de1eb986b43d2fb0f564d8343e51190dd/bpy-4.5.18-cp311-cp311-win_amd64.whl",
+    "metadata": "https://pypi.org/pypi/bpy/4.5.18/json"
+  },
+  {
+    "name": "numpy",
+    "version": "1.26.4",
+    "filename": "numpy-1.26.4-cp311-cp311-win_amd64.whl",
+    "sha256": "cd25bcecc4974d09257ffcd1f098ee778f7834c3ad767fe5db785be9a4aa9cb2",
+    "size": 15811913,
+    "url": "https://files.pythonhosted.org/packages/3f/6b/5610004206cf7f8e7ad91c5a85a8c71b2f2f8051a0c0c4d5916b76d6cbb2/numpy-1.26.4-cp311-cp311-win_amd64.whl",
+    "metadata": "https://pypi.org/pypi/numpy/1.26.4/json"
+  },
+  {
+    "name": "Cython",
+    "version": "3.2.4",
+    "filename": "cython-3.2.4-cp311-cp311-win_amd64.whl",
+    "sha256": "1a64a112a34ec719b47c01395647e54fb4cf088a511613f9a3a5196694e8e382",
+    "size": 2769990,
+    "url": "https://files.pythonhosted.org/packages/32/e4/424a004d7c0d8a4050c81846ebbd22272ececfa9a498cb340aa44fccbec2/cython-3.2.4-cp311-cp311-win_amd64.whl",
+    "metadata": "https://pypi.org/pypi/Cython/3.2.4/json"
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "filename": "requests-2.34.2-py3-none-any.whl",
+    "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "size": 73075,
+    "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+    "metadata": "https://pypi.org/pypi/requests/2.34.2/json"
+  },
+  {
+    "name": "zstandard",
+    "version": "0.25.0",
+    "filename": "zstandard-0.25.0-cp311-cp311-win_amd64.whl",
+    "sha256": "daab68faadb847063d0c56f361a289c4f268706b598afbf9ad113cbe5c38b6b2",
+    "size": 506183,
+    "url": "https://files.pythonhosted.org/packages/43/a3/c6155f5c1cce691cb80dfd38627046e50af3ee9ddc5d0b45b9b063bfb8c9/zstandard-0.25.0-cp311-cp311-win_amd64.whl",
+    "metadata": "https://pypi.org/pypi/zstandard/0.25.0/json"
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.4.7",
+    "filename": "charset_normalizer-3.4.7-cp311-cp311-win_amd64.whl",
+    "sha256": "8e385e4267ab76874ae30db04c627faaaf0b509e1ccc11a95b3fc3e83f855c00",
+    "size": 159281,
+    "url": "https://files.pythonhosted.org/packages/20/d9/5f67790f06b735d7c7637171bbfd89882ad67201891b7275e51116ed8207/charset_normalizer-3.4.7-cp311-cp311-win_amd64.whl",
+    "metadata": "https://pypi.org/pypi/charset-normalizer/3.4.7/json"
+  },
+  {
+    "name": "urllib3",
+    "version": "2.6.3",
+    "filename": "urllib3-2.6.3-py3-none-any.whl",
+    "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4",
+    "size": 131584,
+    "url": "https://files.pythonhosted.org/packages/39/08/aaaad47bc4e9dc8c725e68f9d04865dbcb2052843ff09c97b08904852d84/urllib3-2.6.3-py3-none-any.whl",
+    "metadata": "https://pypi.org/pypi/urllib3/2.6.3/json"
+  },
+  {
+    "name": "idna",
+    "version": "3.11",
+    "filename": "idna-3.11-py3-none-any.whl",
+    "sha256": "771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea",
+    "size": 71008,
+    "url": "https://files.pythonhosted.org/packages/0e/61/66938bbb5fc52dbdf84594873d5b51fb1f7c7794e9c0f5bd885f30bc507b/idna-3.11-py3-none-any.whl",
+    "metadata": "https://pypi.org/pypi/idna/3.11/json"
+  },
+  {
+    "name": "certifi",
+    "version": "2026.2.25",
+    "filename": "certifi-2026.2.25-py3-none-any.whl",
+    "sha256": "027692e4402ad994f1c42e52a4997a9763c646b73e4096e4d5d6db8af1d6f0fa",
+    "size": 153684,
+    "url": "https://files.pythonhosted.org/packages/9a/3c/c17fb3ca2d9c3acff52e30b309f538586f9f5b9c9cf454f3845fc9af4881/certifi-2026.2.25-py3-none-any.whl",
+    "metadata": "https://pypi.org/pypi/certifi/2026.2.25/json"
+  }
+]

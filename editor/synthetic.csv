@@ -1,0 +1,18 @@
+profile,fixture,edit,status,reason,vertices_in,vertices_out,unique_position_strings_out,faces_in,faces_out,vt_in,vt_out,vn_in,vn_out,groups_in,groups_out,objects_in,objects_out,smoothing_out,corner_uv_index_not_vertex_index_in,corner_uv_index_not_vertex_index_out,sheared_corners,vertices_reordered,faces_reordered,cyclic_rotations,f32_xyz_words_changed,xyz_max_component_difference,xyz_rms_distance,uv_max_error,input_obj_bytes,returned_obj_bytes,mtl_bytes,process_s,working_set_peak_bytes
+defaults,plain,identity,accepted,,76,76,76,108,108,76,76,0,108,1,0,0,1,1,0,167,0,0,0,0,140,0.0009770625,0.001325400624812006,0.0,6661,10861,56,1.75893,168452096
+defaults,plain,shear,accepted,,76,76,76,108,108,76,76,0,108,1,0,0,1,1,0,167,297,0,0,0,140,0.0009770625,0.001325400624812006,0.0,6661,10887,56,1.76619,169201664
+defaults,groups,shear,accepted,,76,76,76,108,108,76,76,0,108,2,0,0,1,1,0,167,297,0,0,0,140,0.0009770625,0.001325400624812006,0.0,6669,10887,56,1.67535,169377792
+defaults,loops,shear,accepted,,76,76,76,108,108,324,76,0,108,1,0,0,1,1,322,167,297,0,0,0,140,0.0009770625,0.001325400624812006,0.0,9714,10887,56,1.70274,169242624
+defaults,reindexed,shear,accepted,,76,76,76,108,108,76,76,0,108,1,0,0,1,1,315,315,297,0,0,0,140,0.0009770625,0.001325400624812006,0.0,6643,10875,56,1.64533,168808448
+metric,plain,identity,accepted,,76,76,76,108,108,76,76,0,0,1,0,0,1,1,0,167,0,0,0,0,0,5e-07,5.134398474735713e-07,0.0,6661,7169,0,1.66802,168591360
+metric,plain,shear,accepted,,76,76,76,108,108,76,76,0,0,1,0,0,1,1,0,167,297,0,0,0,0,5e-07,5.134398474735713e-07,0.0,6661,7195,0,1.65584,168534016
+metric,groups,shear,accepted,,76,76,76,108,108,76,76,0,0,2,0,0,1,1,0,167,297,0,0,0,0,5e-07,5.134398474735713e-07,0.0,6669,7195,0,1.59816,168583168
+metric,loops,shear,accepted,,76,76,76,108,108,324,76,0,0,1,0,0,1,1,322,167,297,0,0,0,0,5e-07,5.134398474735713e-07,0.0,9714,7195,0,1.65896,169103360
+metric,reindexed,shear,accepted,,76,76,76,108,108,76,76,0,0,1,0,0,1,1,315,315,297,0,0,0,0,5e-07,5.134398474735712e-07,0.0,6643,7183,0,1.60305,169222144
+metric,plain,reorder,accepted,,76,76,76,108,108,76,76,0,0,1,0,0,1,1,0,324,297,76,0,0,0,5e-07,5.134398474735713e-07,0.0,6661,7195,0,1.61675,168161280
+metric,seam,shear,rejected,before line 200: UV seam at shared vertex,76,76,76,108,108,77,77,0,0,1,0,0,1,1,3,199,297,,,,,,,,6673,7221,0,1.65804,168325120
+metric,twins,shear,rejected,before: duplicate XYZ,77,77,76,108,108,77,76,0,0,1,0,0,1,1,0,167,297,,,,,,,,6724,7236,0,1.67398,169033728
+metric,plain,flip,rejected,face winding changed at returned face 1,76,76,76,108,108,76,76,0,0,1,0,0,1,1,0,170,297,,,,,,,,6661,7195,0,1.7428,168280064
+metric,plain,move,rejected,unmatched XYZ at source vertex 1,76,76,76,108,108,76,76,0,0,1,0,0,1,1,0,167,297,,,,,,,,6661,7195,0,1.73463,169091072
+metric,plain,merge,rejected,after line 157: UV seam at shared vertex,76,75,75,108,107,76,76,0,0,1,0,0,1,1,0,215,297,,,,,,,,6661,7134,0,1.66235,169160704
+metric,plain,seam,rejected,after line 159: UV seam at shared vertex,76,76,76,108,108,76,77,0,0,1,0,0,1,1,0,212,297,,,,,,,,6661,7222,0,1.65477,168198144
