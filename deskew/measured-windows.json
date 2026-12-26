@@ -1,0 +1,13 @@
+{
+  "patchobj.py": "7af11ff5cfcce26d9d46261a25426477c4ad75054eb89e107c17c22083c73149",
+  "papyrus_uv.py": "81158612adf559002e95c8abcde6216952346a0772f77404f04269c4c348084b",
+  "edit_check.py": "fb4550f827281c63e8ee7c079ea6f2916444f2d036018e5bbe1d3e33363acef3",
+  "adaptive.py": "8e75d190e30ff82a2bcb7f8db00cca6239e527ec87e02452e3dad64278a0a9a8",
+  "lift.py": "97d2ff1cfdb1fcef5716f58a511e7636d1d4284935e17efb6c543beeb9aa3705",
+  "precision.py": "a62af083d326b1900ee497277fc2167fcb0a146c699689aff28d728e8aa0a49a",
+  "oracle.py": "b2e43ea8cf04680328a843f1ca41b7720838ef92e670a6dc7d2fa06ed2813929",
+  "warp.py": "b1ff36a5829d22719fd73bb738b62d3bf12cb86afa75363a1ad20ceca4d5f0b7",
+  "editor/cross.py": "b2314c9f811dfa0ca663a2fc855021afb7126812501cd74c5233d9c8af9685e4",
+  "editor/fixture.py": "be8ffa9a6c5ba7619499eef1a319f7f90ab03a433af0fde2b2e26cf37c352718",
+  "editor/verify_obj.py": "49a4aa8fe710baf132c3d5aaabe88c09faca0c6f364d3e14a2db4c32630dfd28"
+}

@@ -1,0 +1,11 @@
+case,decision,valid_points,added,lost,complete_quads,max_error,over_limit,max_jump,max_mixed_jump,source_components,returned_components,mixed_component_quads,cross_component_edges,gap_quads,same_component_gap_quads,boundary_crossing_quads,uncovered_center_quads,flagged_quads,components_without_samples,components_without_complete_cells,split_source_components
+unchanged,PASS,400,0,0,324,0.0,0,4.0,,4,4,0,0,0,0,0,0,0,0,0,0
+gap6,PASS,400,0,0,324,0.0,0,4.0,,4,4,0,0,0,0,0,0,0,0,0,0
+gap2,WARN,400,0,0,333,0.0,0,542.0,542.0,4,3,9,10,9,0,9,9,9,0,0,
+0841,PASS,908450,0,0,905977,0.0,0,5.927673721631621,,1,1,0,0,0,0,0,0,0,0,0,0
+0343,PASS,658850,0,0,656117,0.0,0,10.259626950049892,,1,1,0,0,0,0,0,0,0,0,0,0
+0211,PASS,548925,0,0,546512,0.0,0,6.579516469797567,,1,1,0,0,0,0,0,0,0,0,0,0
+0306B,PASS,1820650,0,0,1817497,0.0,0,112.39617700650925,,1,1,0,0,0,0,0,0,0,0,0,0
+0009B,PASS,1721025,0,0,1717605,0.0,0,4.989031825582108,,1,1,0,0,0,0,0,0,0,0,0,0
+1447,PASS,1859875,0,0,1855884,0.0,0,25.00460543770111,,4,4,0,0,0,0,0,0,0,0,0,0
+0800,PASS,144575,0,0,143460,0.0,0,4.193636426226326,,1,1,0,0,0,0,0,0,0,0,0,0

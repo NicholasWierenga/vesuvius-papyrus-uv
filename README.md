@@ -8,6 +8,10 @@ On three reserved public tracings the editable files and receipts totaled **602 
 
 [Generated demo](#first-run) · [Blender settings](editor/USAGE.md) · [Side-by-side results](RESULTS.md) · [Limits](METHOD.md) · [Source and credit](DATA.md)
 
+[Check the imported grid](finalcheck/README.md) · [Fresh Blender trial](deskew/README.md) · [Choosing mesh density](density/README.md) · [An earlier Villa alternative](LEGACY.md) · [Solver trial](SOLVER.md)
+
+An older Villa transfer utility matched all seven aligned results when given the same small meshes. On a separate tracing, a scripted Blender correction reproduced all 803,979 reference positions. The checker still found one partially unsupported cell. Matching the reference only establishes agreement with what the importer produced.
+
 ![Position error and coverage for Villa coarse import, compact import and restoration on three public tracings after the grid-aligned edit](figures/OBJ-primary.png)
 
 Pink shows lost positions. Green in the final column indicates agreement with the reference for **this edit**. The first two columns show why keeping the outline alone is insufficient. Several other methods also matched the final positions with the transfer step. [Full results and counterexamples](RESULTS.md).
@@ -53,6 +57,15 @@ When satisfied with the measurements, import **detail/surface.obj** into a new p
 ```powershell
 & "$bin\vc_obj2tifxyz.exe" detail/surface.obj returned.tifxyz --uv-metric --uv-downsample=4
 ```
+
+Run the optional check from the repository root using the **restore** receipt digest recorded above. Run it on the returned files before using them for interpolation.
+
+```powershell
+python -B -m finalcheck $source detail returned.tifxyz --sha256 $result.sha256
+$LASTEXITCODE
+```
+
+Only exit 0 means the [listed checks](finalcheck/README.md) passed. Exit 1 warns about the returned grid and exit 2 means the check could not reach a decision. Neither a pass nor matching coordinates establish the intended scale or physical continuity.
 
 Check the actual output shape and support, new scale and quality in the intended downstream application. Use the modern importer. The grid checks and experiments here apply to official Windows Villa [54e1f07](https://github.com/ScrollPrize/villa/commit/54e1f07ad8097953035351f4b1db834ee1d59c99). Changes in importer flags or versions can change sample membership. The checked sampling step is approximately four metric UV units. The scale saved by Villa may differ from 0.25 because it is measured from the output XYZ.
 

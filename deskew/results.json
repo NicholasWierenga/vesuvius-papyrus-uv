@@ -1,0 +1,761 @@
+{
+  "source": {
+    "original_shape_yx": [
+      293,
+      168
+    ],
+    "source_bytes": 591515,
+    "valid": 32635,
+    "incident": 32632,
+    "complete": 32160,
+    "raw_frame_equal": true,
+    "raw_vertices": 32632,
+    "raw_faces": 64320,
+    "stock_vs_dense_uv": false,
+    "stock_vs_dense_xyz": false,
+    "stock_vs_dense_oriented": false
+  },
+  "cases": {
+    "full": {
+      "completed": true,
+      "vertices": 32632,
+      "faces": 64320,
+      "shape_yx": [
+        1451,
+        830
+      ],
+      "valid": 803979,
+      "complete": 801537,
+      "mask_file": false,
+      "scale": [
+        0.25039276480674744,
+        0.249810129404068
+      ],
+      "native_bytes": 14453194,
+      "pitch": [
+        4.000301568154403,
+        4.0
+      ],
+      "minimum_same": true,
+      "maximum_same": true,
+      "same_frame": true,
+      "cost": {
+        "stages": {
+          "prepare": {
+            "exit": 0,
+            "seconds": 0.44025239953771234,
+            "process_peak": 57831424,
+            "tree_sampled_rss": 63729664,
+            "processes": 2,
+            "samples": 14
+          },
+          "blender": {
+            "exit": 0,
+            "seconds": 2.1999685000628233,
+            "process_peak": 192372736,
+            "tree_sampled_rss": 192241664,
+            "processes": 2,
+            "samples": 67
+          },
+          "native": {
+            "exit": 0,
+            "seconds": 2.6268883999437094,
+            "process_peak": 51978240,
+            "tree_sampled_rss": 51855360,
+            "processes": 1,
+            "samples": 40
+          }
+        },
+        "elapsed": 5.312380000017583,
+        "max_single_process": 192372736,
+        "sampled_tree_rss": 192241664,
+        "editable": 5979215,
+        "receipt": 0,
+        "edit_package": 5979215,
+        "stock_raw": 0,
+        "edit_output": 4416536,
+        "detail": 0,
+        "detail_receipt": 0,
+        "pin_record": 170,
+        "editor": {
+          "edit": 0.04943080013617873,
+          "export": 0.05915000010281801,
+          "import": 0.1299644997343421,
+          "total": 1.7529368996620178
+        },
+        "changed_corners": 192960,
+        "corners": 192960,
+        "audit_receipt": 5071
+      },
+      "editor_exact": true,
+      "edit_vertices": 32632,
+      "edit_faces": 64320,
+      "max_edit_error": 0.0,
+      "full_xyz_exact": true,
+      "full_uv_exact": true,
+      "oriented_faces_exact": true,
+      "score": {
+        "shape_yx": [
+          1451,
+          830
+        ],
+        "points": {
+          "slots": 1204330,
+          "actual": 803979,
+          "reference": 803979,
+          "common": 803979,
+          "missing": 0,
+          "extra": 0,
+          "coverage": 1.0
+        },
+        "cells": {
+          "slots": 1202050,
+          "actual": 801537,
+          "reference": 801537,
+          "common": 801537,
+          "missing": 0,
+          "extra": 0,
+          "coverage": 1.0
+        },
+        "xyz": {
+          "common": 803979,
+          "exact_values": 803979,
+          "exact_bits": 803979,
+          "different_words_all": [
+            0,
+            0,
+            0
+          ],
+          "different_words_common": [
+            0,
+            0,
+            0
+          ],
+          "over_0_01": 0,
+          "rms": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "actual_scale": [
+          0.25039276480674744,
+          0.249810129404068
+        ],
+        "reference_scale": [
+          0.25039276480674744,
+          0.249810129404068
+        ],
+        "scale_equal": true,
+        "masks_present": [
+          false,
+          false
+        ],
+        "mask_different": null
+      }
+    },
+    "adaptive": {
+      "completed": true,
+      "vertices": 32632,
+      "faces": 64320,
+      "shape_yx": [
+        1451,
+        830
+      ],
+      "valid": 803979,
+      "complete": 801537,
+      "mask_file": false,
+      "scale": [
+        0.25039276480674744,
+        0.249810129404068
+      ],
+      "native_bytes": 14453194,
+      "pitch": [
+        4.000301568154403,
+        4.0
+      ],
+      "minimum_same": true,
+      "maximum_same": true,
+      "same_frame": true,
+      "cost": {
+        "stages": {
+          "prepare": {
+            "exit": 0,
+            "seconds": 0.36705120000988245,
+            "process_peak": 39907328,
+            "tree_sampled_rss": 43491328,
+            "processes": 2,
+            "samples": 7
+          },
+          "blender": {
+            "exit": 0,
+            "seconds": 1.7961348998360336,
+            "process_peak": 168316928,
+            "tree_sampled_rss": 164630528,
+            "processes": 2,
+            "samples": 39
+          },
+          "restore": {
+            "exit": 0,
+            "seconds": 1.2181808999739587,
+            "process_peak": 174141440,
+            "tree_sampled_rss": 134295552,
+            "processes": 2,
+            "samples": 27
+          },
+          "native": {
+            "exit": 0,
+            "seconds": 0.8650911999866366,
+            "process_peak": 52383744,
+            "tree_sampled_rss": 40001536,
+            "processes": 1,
+            "samples": 16
+          }
+        },
+        "elapsed": 4.292522800154984,
+        "max_single_process": 174141440,
+        "sampled_tree_rss": 164630528,
+        "editable": 156634,
+        "receipt": 1039,
+        "edit_package": 157673,
+        "stock_raw": 0,
+        "edit_output": 118571,
+        "detail": 6041466,
+        "detail_receipt": 3562,
+        "pin_record": 252,
+        "editor": {
+          "edit": 0.0014709001407027245,
+          "export": 0.0025184997357428074,
+          "import": 0.004767999984323978,
+          "total": 1.5493537997826934
+        },
+        "changed_corners": 5331,
+        "corners": 5331,
+        "audit_receipt": 5063
+      },
+      "editor_exact": true,
+      "edit_vertices": 1128,
+      "edit_faces": 1777,
+      "max_edit_error": 0.0,
+      "full_xyz_exact": true,
+      "full_uv_exact": true,
+      "oriented_faces_exact": true,
+      "score": {
+        "shape_yx": [
+          1451,
+          830
+        ],
+        "points": {
+          "slots": 1204330,
+          "actual": 803979,
+          "reference": 803979,
+          "common": 803979,
+          "missing": 0,
+          "extra": 0,
+          "coverage": 1.0
+        },
+        "cells": {
+          "slots": 1202050,
+          "actual": 801537,
+          "reference": 801537,
+          "common": 801537,
+          "missing": 0,
+          "extra": 0,
+          "coverage": 1.0
+        },
+        "xyz": {
+          "common": 803979,
+          "exact_values": 803979,
+          "exact_bits": 803979,
+          "different_words_all": [
+            0,
+            0,
+            0
+          ],
+          "different_words_common": [
+            0,
+            0,
+            0
+          ],
+          "over_0_01": 0,
+          "rms": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "actual_scale": [
+          0.25039276480674744,
+          0.249810129404068
+        ],
+        "reference_scale": [
+          0.25039276480674744,
+          0.249810129404068
+        ],
+        "scale_equal": true,
+        "masks_present": [
+          false,
+          false
+        ],
+        "mask_different": null
+      }
+    },
+    "stock4": {
+      "completed": true,
+      "vertices": 2040,
+      "faces": 3851,
+      "shape_yx": [
+        1421,
+        816
+      ],
+      "valid": 770210,
+      "complete": 767842,
+      "mask_file": false,
+      "scale": [
+        0.25067615509033203,
+        0.25020116567611694
+      ],
+      "native_bytes": 13915652,
+      "pitch": [
+        4.0,
+        4.0
+      ],
+      "minimum_same": false,
+      "maximum_same": false,
+      "same_frame": false,
+      "cost": {
+        "stages": {
+          "export": {
+            "exit": 0,
+            "seconds": 0.16704680025577545,
+            "process_peak": 19230720,
+            "tree_sampled_rss": 18272256,
+            "processes": 1,
+            "samples": 3
+          },
+          "prepare": {
+            "exit": 0,
+            "seconds": 0.35506589990109205,
+            "process_peak": 167653376,
+            "tree_sampled_rss": 89501696,
+            "processes": 2,
+            "samples": 7
+          },
+          "blender": {
+            "exit": 0,
+            "seconds": 1.79099790006876,
+            "process_peak": 168361984,
+            "tree_sampled_rss": 165089280,
+            "processes": 1,
+            "samples": 39
+          },
+          "native": {
+            "exit": 0,
+            "seconds": 0.23486900003626943,
+            "process_peak": 49524736,
+            "tree_sampled_rss": 48521216,
+            "processes": 1,
+            "samples": 4
+          }
+        },
+        "elapsed": 2.590681599918753,
+        "max_single_process": 168361984,
+        "sampled_tree_rss": 165089280,
+        "editable": 323191,
+        "receipt": 0,
+        "edit_package": 323191,
+        "stock_raw": 368212,
+        "edit_output": 242398,
+        "detail": 0,
+        "detail_receipt": 0,
+        "pin_record": 170,
+        "editor": {
+          "edit": 0.004412500187754631,
+          "export": 0.004764000419527292,
+          "import": 0.00852670008316636,
+          "total": 1.4785758997313678
+        },
+        "changed_corners": 11553,
+        "corners": 11553,
+        "audit_receipt": 5058
+      },
+      "editor_exact": true,
+      "edit_vertices": 2040,
+      "edit_faces": 3851,
+      "max_edit_error": 0.0
+    },
+    "stock8": {
+      "completed": true,
+      "vertices": 507,
+      "faces": 904,
+      "shape_yx": [
+        1401,
+        778
+      ],
+      "valid": 722749,
+      "complete": 720504,
+      "mask_file": false,
+      "scale": [
+        0.25082558393478394,
+        0.25059470534324646
+      ],
+      "native_bytes": 13080923,
+      "pitch": [
+        4.002574002574002,
+        4.0
+      ],
+      "minimum_same": false,
+      "maximum_same": false,
+      "same_frame": false,
+      "cost": {
+        "stages": {
+          "export": {
+            "exit": 0,
+            "seconds": 0.14281779993325472,
+            "process_peak": 18837504,
+            "tree_sampled_rss": 18837504,
+            "processes": 1,
+            "samples": 2
+          },
+          "prepare": {
+            "exit": 0,
+            "seconds": 0.395597199909389,
+            "process_peak": 167559168,
+            "tree_sampled_rss": 153362432,
+            "processes": 2,
+            "samples": 7
+          },
+          "blender": {
+            "exit": 0,
+            "seconds": 3.4853134998120368,
+            "process_peak": 168517632,
+            "tree_sampled_rss": 168513536,
+            "processes": 2,
+            "samples": 75
+          },
+          "native": {
+            "exit": 0,
+            "seconds": 0.2054367996752262,
+            "process_peak": 47263744,
+            "tree_sampled_rss": 46395392,
+            "processes": 1,
+            "samples": 5
+          }
+        },
+        "elapsed": 4.277022200170904,
+        "max_single_process": 168517632,
+        "sampled_tree_rss": 168513536,
+        "editable": 72670,
+        "receipt": 0,
+        "edit_package": 72670,
+        "stock_raw": 83806,
+        "edit_output": 55158,
+        "detail": 0,
+        "detail_receipt": 0,
+        "pin_record": 170,
+        "editor": {
+          "edit": 0.0007766997441649437,
+          "export": 0.00314809987321496,
+          "import": 0.002745200414210558,
+          "total": 2.8562143999151886
+        },
+        "changed_corners": 2712,
+        "corners": 2712,
+        "audit_receipt": 5047
+      },
+      "editor_exact": true,
+      "edit_vertices": 507,
+      "edit_faces": 904,
+      "max_edit_error": 0.0
+    },
+    "formula": {
+      "completed": true,
+      "vertices": 32632,
+      "faces": 64320,
+      "shape_yx": [
+        1451,
+        830
+      ],
+      "valid": 803979,
+      "complete": 801537,
+      "mask_file": false,
+      "scale": [
+        0.25039276480674744,
+        0.249810129404068
+      ],
+      "native_bytes": 14453194,
+      "pitch": [
+        4.000301568154403,
+        4.0
+      ],
+      "minimum_same": true,
+      "maximum_same": true,
+      "same_frame": true,
+      "cost": {
+        "stages": {
+          "prepare": {
+            "exit": 0,
+            "seconds": 0.5105389999225736,
+            "process_peak": 57962496,
+            "tree_sampled_rss": 63860736,
+            "processes": 2,
+            "samples": 12
+          },
+          "native": {
+            "exit": 0,
+            "seconds": 0.8210567999631166,
+            "process_peak": 52396032,
+            "tree_sampled_rss": 48115712,
+            "processes": 1,
+            "samples": 17
+          }
+        },
+        "elapsed": 1.3505935999564826,
+        "max_single_process": 57962496,
+        "sampled_tree_rss": 63860736,
+        "editable": 0,
+        "receipt": 0,
+        "edit_package": 0,
+        "stock_raw": 0,
+        "edit_output": 6041466,
+        "detail": 0,
+        "detail_receipt": 0,
+        "pin_record": 86
+      },
+      "full_xyz_exact": true,
+      "full_uv_exact": true,
+      "oriented_faces_exact": true,
+      "score": {
+        "shape_yx": [
+          1451,
+          830
+        ],
+        "points": {
+          "slots": 1204330,
+          "actual": 803979,
+          "reference": 803979,
+          "common": 803979,
+          "missing": 0,
+          "extra": 0,
+          "coverage": 1.0
+        },
+        "cells": {
+          "slots": 1202050,
+          "actual": 801537,
+          "reference": 801537,
+          "common": 801537,
+          "missing": 0,
+          "extra": 0,
+          "coverage": 1.0
+        },
+        "xyz": {
+          "common": 803979,
+          "exact_values": 803979,
+          "exact_bits": 803979,
+          "different_words_all": [
+            0,
+            0,
+            0
+          ],
+          "different_words_common": [
+            0,
+            0,
+            0
+          ],
+          "over_0_01": 0,
+          "rms": 0.0,
+          "max": 0.0,
+          "p95": 0.0
+        },
+        "actual_scale": [
+          0.25039276480674744,
+          0.249810129404068
+        ],
+        "reference_scale": [
+          0.25039276480674744,
+          0.249810129404068
+        ],
+        "scale_equal": true,
+        "masks_present": [
+          false,
+          false
+        ],
+        "mask_different": null
+      }
+    },
+    "direct": {
+      "completed": true,
+      "vertices": 1128,
+      "faces": 1777,
+      "shape_yx": [
+        1451,
+        830
+      ],
+      "valid": 803979,
+      "complete": 801537,
+      "mask_file": false,
+      "scale": [
+        0.2509726285934448,
+        0.2505420744419098
+      ],
+      "native_bytes": 14453195,
+      "pitch": [
+        4.000301568154403,
+        4.0
+      ],
+      "minimum_same": true,
+      "maximum_same": true,
+      "same_frame": true,
+      "cost": {
+        "stages": {
+          "prepare": {
+            "exit": 0,
+            "seconds": 0.36705120000988245,
+            "process_peak": 39907328,
+            "tree_sampled_rss": 43491328,
+            "processes": 2,
+            "samples": 7
+          },
+          "blender": {
+            "exit": 0,
+            "seconds": 1.7961348998360336,
+            "process_peak": 168316928,
+            "tree_sampled_rss": 164630528,
+            "processes": 2,
+            "samples": 39
+          },
+          "direct": {
+            "exit": 0,
+            "seconds": 0.22573859989643097,
+            "process_peak": 50601984,
+            "tree_sampled_rss": 46735360,
+            "processes": 1,
+            "samples": 5
+          }
+        },
+        "elapsed": 2.4268626999109983,
+        "max_single_process": 168316928,
+        "sampled_tree_rss": 164630528,
+        "editable": 156634,
+        "receipt": 1039,
+        "edit_package": 157673,
+        "stock_raw": 0,
+        "edit_output": 118571,
+        "detail": 0,
+        "detail_receipt": 0,
+        "pin_record": 252,
+        "editor": {
+          "edit": 0.0014709001407027245,
+          "export": 0.0025184997357428074,
+          "import": 0.004767999984323978,
+          "total": 1.5493537997826934
+        },
+        "changed_corners": 5331,
+        "corners": 5331,
+        "audit_receipt": 5063
+      },
+      "editor_exact": true,
+      "edit_vertices": 1128,
+      "edit_faces": 1777,
+      "max_edit_error": 0.0,
+      "score": {
+        "shape_yx": [
+          1451,
+          830
+        ],
+        "points": {
+          "slots": 1204330,
+          "actual": 803979,
+          "reference": 803979,
+          "common": 803979,
+          "missing": 0,
+          "extra": 0,
+          "coverage": 1.0
+        },
+        "cells": {
+          "slots": 1202050,
+          "actual": 801537,
+          "reference": 801537,
+          "common": 801537,
+          "missing": 0,
+          "extra": 0,
+          "coverage": 1.0
+        },
+        "xyz": {
+          "common": 803979,
+          "exact_values": 987,
+          "exact_bits": 987,
+          "different_words_all": [
+            802737,
+            802873,
+            802430
+          ],
+          "different_words_common": [
+            802737,
+            802873,
+            802430
+          ],
+          "over_0_01": 802024,
+          "rms": 5.433466163465216,
+          "max": 35.370420839637774,
+          "p95": 11.53145969336792
+        },
+        "actual_scale": [
+          0.2509726285934448,
+          0.2505420744419098
+        ],
+        "reference_scale": [
+          0.25039276480674744,
+          0.249810129404068
+        ],
+        "scale_equal": false,
+        "masks_present": [
+          false,
+          false
+        ],
+        "mask_different": null
+      }
+    },
+    "before": {
+      "completed": true,
+      "vertices": 32632,
+      "faces": 64320,
+      "shape_yx": [
+        1451,
+        826
+      ],
+      "valid": 804000,
+      "complete": 801646,
+      "mask_file": false,
+      "scale": [
+        0.2503950893878937,
+        0.2502610385417938
+      ],
+      "native_bytes": 14383549,
+      "pitch": [
+        4.0,
+        4.0
+      ],
+      "minimum_same": false,
+      "maximum_same": false,
+      "same_frame": false,
+      "stock_bytes": 6701165,
+      "timing": {
+        "export": {
+          "exit": 0,
+          "seconds": 0.17478629993274808,
+          "process_peak": 22151168,
+          "tree_sampled_rss": 21241856,
+          "processes": 1,
+          "samples": 4
+        },
+        "native": {
+          "exit": 0,
+          "seconds": 0.8121806997805834,
+          "process_peak": 51855360,
+          "tree_sampled_rss": 46583808,
+          "processes": 1,
+          "samples": 17
+        }
+      }
+    }
+  },
+  "size_ratio": 37.921616256429445,
+  "passed": true
+}

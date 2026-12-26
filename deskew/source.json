@@ -1,0 +1,27 @@
+{
+  "prefix": "PHerc0500P2/segments/20250825181907-0/mesh/20250825181907-on-20250820143440-9.362um.tifxyz/",
+  "sha256": {
+    "meta.json": "d2e6fb8c95641fb879ad60b22390a6a37c57542a3e830a2f5326cde17edacf7c",
+    "x.tif": "453737a424736454379560c15ac0c072105b0cdc522fb31a8660207f86351718",
+    "y.tif": "2b442c64b9ce203cc847ac8403a870a14f75167edb773829d642c8c2faba37dc",
+    "z.tif": "a6a73143295073db5f427e6ed8c33450243cdee47d06dd0ab6c3113650866c61"
+  },
+  "etag": {
+    "meta.json": [
+      425,
+      "65dce8b28ca6d1b2da5bd947c0c28ff9"
+    ],
+    "x.tif": [
+      197030,
+      "95fd71dc0f171003a696689b49552e07"
+    ],
+    "y.tif": [
+      197030,
+      "d38bbb6caca4af252ea552627a67926a"
+    ],
+    "z.tif": [
+      197030,
+      "cb2059aa5032acbec54778d1ba4bea5e"
+    ]
+  }
+}
