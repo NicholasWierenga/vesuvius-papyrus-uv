@@ -23,6 +23,8 @@ The smoke test generates an invented compact sheet. Each `--out` must be a new d
 
 ## Apply the documented edit to a prepared copy
 
+From the repository root, use the Python 3.12 launcher environment for `python`. Install its [dependencies](../requirements.txt) with `python -m pip install -r requirements.txt psutil==7.2.2`. Keep bpy in the separate Python 3.11 environment selected by `--python`.
+
 Use an authorized local TIFXYZ surface with both input scales 0.05. Work on a private copy and use new output directories. Keep the original source, compact OBJ, original receipt and independently retained receipt digest. Run these commands from the repository root. Supply your own authorized local paths. The comparison results use the original study implementation. This release adds more checks on the input and output.
 
 ```sh
