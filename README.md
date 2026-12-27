@@ -10,6 +10,8 @@ On three reserved public tracings the editable files and receipts totaled **602 
 
 [Check the imported grid](finalcheck/README.md) · [Fresh Blender trial](deskew/README.md) · [Choosing mesh density](density/README.md) · [An earlier Villa alternative](LEGACY.md) · [Solver trial](SOLVER.md)
 
+**Already edited the mesh?** [Continue on a step-2 proxy](reedit/README.md) to apply just the next displacement. A [worked example](reedit/TWO_EDITS.md) shows why ordinary interpolation on a new grid can move 18 UV pairs before any further edit. The [saved-chart comparison](reedit/RESULTS.md) measures both the smaller editing files and the extra storage for verification.
+
 An older Villa transfer utility matched all seven aligned results when given the same small meshes. On a separate tracing, a scripted Blender correction reproduced all 803,979 reference positions. The checker still found one partially unsupported cell. Matching the reference only establishes agreement with what the importer produced.
 
 ![Position error and coverage for Villa coarse import, compact import and restoration on three public tracings after the grid-aligned edit](figures/OBJ-primary.png)
